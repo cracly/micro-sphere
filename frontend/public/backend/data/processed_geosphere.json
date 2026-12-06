@@ -8,7 +8,7 @@
   "source": "GeoSphere Austria",
   "forecast_type": "nowcast",
   "resolution_minutes": 15,
-  "last_updated": "2026-12-06T09:14:15.473655+01:00",
+  "last_updated": "2026-12-06T18:15:21.064194+01:00",
   "units": {
     "temperature": "°C",
     "precipitation": "mm",
@@ -19,112 +19,112 @@
   },
   "forecast_data": [
     {
-      "time": "2026-12-06T08:00+00:00",
-      "temperature": -3.29,
+      "time": "2026-12-06T17:15+00:00",
+      "temperature": -2.74,
       "precipitation": 0.0,
-      "dew_point": -3.29,
-      "wind_direction": 255.5,
+      "dew_point": -3.07,
+      "wind_direction": 252.3,
+      "wind_speed": 2.4,
+      "wind_gusts": 6.2
+    },
+    {
+      "time": "2026-12-06T17:30+00:00",
+      "temperature": -2.93,
+      "precipitation": 0.0,
+      "dew_point": -3.16,
+      "wind_direction": 252.0,
+      "wind_speed": 2.5,
+      "wind_gusts": 6.2
+    },
+    {
+      "time": "2026-12-06T17:45+00:00",
+      "temperature": -3.12,
+      "precipitation": 0.0,
+      "dew_point": -3.24,
+      "wind_direction": 259.8,
       "wind_speed": 4.0,
-      "wind_gusts": 8.5
-    },
-    {
-      "time": "2026-12-06T08:15+00:00",
-      "temperature": -3.09,
-      "precipitation": 0.0,
-      "dew_point": -3.09,
-      "wind_direction": 251.6,
-      "wind_speed": 4.2,
-      "wind_gusts": 8.9
-    },
-    {
-      "time": "2026-12-06T08:30+00:00",
-      "temperature": -2.88,
-      "precipitation": 0.0,
-      "dew_point": -2.88,
-      "wind_direction": 248.1,
-      "wind_speed": 4.5,
-      "wind_gusts": 9.0
-    },
-    {
-      "time": "2026-12-06T08:45+00:00",
-      "temperature": -2.68,
-      "precipitation": 0.0,
-      "dew_point": -2.68,
-      "wind_direction": 245.0,
-      "wind_speed": 4.7,
-      "wind_gusts": 9.0
-    },
-    {
-      "time": "2026-12-06T09:00+00:00",
-      "temperature": -2.64,
-      "precipitation": 0.0,
-      "dew_point": -2.64,
-      "wind_direction": 242.2,
-      "wind_speed": 5.0,
-      "wind_gusts": 9.3
-    },
-    {
-      "time": "2026-12-06T09:15+00:00",
-      "temperature": -2.63,
-      "precipitation": 0.0,
-      "dew_point": -2.81,
-      "wind_direction": 243.9,
-      "wind_speed": 4.7,
-      "wind_gusts": 9.0
-    },
-    {
-      "time": "2026-12-06T09:30+00:00",
-      "temperature": -2.62,
-      "precipitation": 0.0,
-      "dew_point": -3.27,
-      "wind_direction": 245.9,
-      "wind_speed": 4.5,
-      "wind_gusts": 9.0
-    },
-    {
-      "time": "2026-12-06T09:45+00:00",
-      "temperature": -2.55,
-      "precipitation": 0.0,
-      "dew_point": -3.61,
-      "wind_direction": 248.1,
-      "wind_speed": 4.2,
-      "wind_gusts": 8.8
-    },
-    {
-      "time": "2026-12-06T10:00+00:00",
-      "temperature": -2.41,
-      "precipitation": 0.0,
-      "dew_point": -3.81,
-      "wind_direction": 253.3,
-      "wind_speed": 3.6,
       "wind_gusts": 7.7
     },
     {
-      "time": "2026-12-06T10:15+00:00",
-      "temperature": -2.21,
+      "time": "2026-12-06T18:00+00:00",
+      "temperature": -3.32,
       "precipitation": 0.0,
-      "dew_point": -3.84,
-      "wind_direction": 259.5,
-      "wind_speed": 3.3,
-      "wind_gusts": 7.0
+      "dew_point": -3.33,
+      "wind_direction": 262.5,
+      "wind_speed": 5.3,
+      "wind_gusts": 9.7
     },
     {
-      "time": "2026-12-06T10:30+00:00",
-      "temperature": -1.98,
+      "time": "2026-12-06T18:15+00:00",
+      "temperature": -3.53,
       "precipitation": 0.0,
-      "dew_point": -3.8,
-      "wind_direction": 266.9,
-      "wind_speed": 3.0,
-      "wind_gusts": 6.4
+      "dew_point": -3.53,
+      "wind_direction": 271.9,
+      "wind_speed": 5.9,
+      "wind_gusts": 10.8
     },
     {
-      "time": "2026-12-06T10:45+00:00",
-      "temperature": -1.74,
+      "time": "2026-12-06T18:30+00:00",
+      "temperature": -3.81,
       "precipitation": 0.0,
-      "dew_point": -3.74,
-      "wind_direction": 275.7,
-      "wind_speed": 2.8,
-      "wind_gusts": 5.9
+      "dew_point": -3.81,
+      "wind_direction": 279.5,
+      "wind_speed": 6.6,
+      "wind_gusts": 12.1
+    },
+    {
+      "time": "2026-12-06T18:45+00:00",
+      "temperature": -4.09,
+      "precipitation": 0.0,
+      "dew_point": -4.09,
+      "wind_direction": 285.6,
+      "wind_speed": 7.5,
+      "wind_gusts": 13.7
+    },
+    {
+      "time": "2026-12-06T19:00+00:00",
+      "temperature": -4.33,
+      "precipitation": 0.0,
+      "dew_point": -4.33,
+      "wind_direction": 290.5,
+      "wind_speed": 8.4,
+      "wind_gusts": 15.3
+    },
+    {
+      "time": "2026-12-06T19:15+00:00",
+      "temperature": -4.47,
+      "precipitation": 0.0,
+      "dew_point": -4.48,
+      "wind_direction": 299.9,
+      "wind_speed": 7.5,
+      "wind_gusts": 13.6
+    },
+    {
+      "time": "2026-12-06T19:30+00:00",
+      "temperature": -4.57,
+      "precipitation": 0.0,
+      "dew_point": -4.59,
+      "wind_direction": 311.6,
+      "wind_speed": 6.8,
+      "wind_gusts": 12.5
+    },
+    {
+      "time": "2026-12-06T19:45+00:00",
+      "temperature": -4.65,
+      "precipitation": 0.0,
+      "dew_point": -4.67,
+      "wind_direction": 325.0,
+      "wind_speed": 6.5,
+      "wind_gusts": 12.0
+    },
+    {
+      "time": "2026-12-06T20:00+00:00",
+      "temperature": -4.72,
+      "precipitation": 0.0,
+      "dew_point": -4.75,
+      "wind_direction": 338.9,
+      "wind_speed": 6.6,
+      "wind_gusts": 12.1
     }
   ]
 }
